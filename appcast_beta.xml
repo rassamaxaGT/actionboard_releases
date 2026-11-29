@@ -6,6 +6,28 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.9</title>
+            <pubDate>Sun, 29 Nov 2026 20:58:03 +0000</pubDate>
+            <sparkle:version>1.5.0.9</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.9</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.9</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.9
+
+### ⚡ Аналитика нажатий (Keystroke Insights)
+
+- **Определение ОС и нативные клавиши**: Аналитика автоматически распознаёт систему (**macOS** или **Windows**), в том числе при открытии сохранённых снимков, отображает её бейджем и подбирает привычные названия модификаторов (`⌘⇧P`, `⌥⇥` для macOS и `Ctrl+Shift+P`, `Alt+Tab`, `Win+S` для Windows).
+- **Группировка «По комбинациям»**: Добавлен переключатель режима отображения — теперь одинаковые шорткаты, цепочки и фразы можно просматривать единым списком без дублей с указанием программ на карточке и подробной разбивкой при наведении.
+- **Дублирование русской раскладки для текста**: Для текстовых фраз, зафиксированных в латинской раскладке, на карточке сразу показывается вариант на русском (`RU`), а при сохранении в библиотеку можно выбрать нужный вариант.
+
+### 🛠 Исправления и улучшения
+
+- **Шорткаты с Alt на Windows**: Комбинации с `Alt` (например, `Alt+D`, `Alt+Shift+F`) в аналитике Windows больше не отфильтровываются как ввод символов.
+- **Сохранение действий из аналитики**: Добавляемые шорткаты и цепочки корректно разбиваются на отдельные шаги в библиотеке и редакторе макросов.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.9/ActionBoard-mac-v1.5.0-beta.9.dmg" sparkle:version="1.5.0.9" sparkle:shortVersionString="1.5.0-beta.9" sparkle:edSignature="oLisuz9GIjD20sCToqd7bgz6+H++eL9jPmzytDEa7RFCrM4kQl9VLSad9MyNBCZrwNAw1FR8eSnCnyuglfIpBw==" length="329414978" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.9/ActionBoard-mac-v1.5.0-beta.9.zip" sparkle:version="1.5.0.9" sparkle:shortVersionString="1.5.0-beta.9" sparkle:edSignature="64nn7Xg4lsNP4pjVZ2FW6dnFIKYUnFVIk2qe7i46KLbJkFjtZjEaA/FjLYJnV9Des+mwA/7Ejo7I9GPaMySTBg==" length="327473380" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.9/ActionBoard_Setup_v1.5.0-beta.9.exe" sparkle:version="1.5.0-beta.9" length="198943506" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="6aaf7409447be5c480f3a6da351933223b335acb20cf636179bd58d7abee04b0" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.8</title>
             <pubDate>Sat, 28 Nov 2026 10:57:08 +0000</pubDate>
             <sparkle:version>1.5.0.8</sparkle:version>

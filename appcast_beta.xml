@@ -6,6 +6,35 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.10</title>
+            <pubDate>Thu, 03 Dec 2026 20:44:47 +0000</pubDate>
+            <sparkle:version>1.5.0.10</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.10</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.10</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.10
+
+### ⚡ Улучшение Аналитики нажатий (Keystroke Insights)
+
+- **Очистка рекомендаций от шума**: базовые сочетания (`⌘C`, `⌘V`, `⌘Z`, `⌘A`) теперь скрыты по умолчанию с возможностью гибкой настройки в фильтрах, а также исключены срабатывания внутри самого окна ActionBoard, заглавные буквы и цепочки отмены ошибок.
+- **Фильтрация аппаратных макросов**: аналитика больше не дублирует уже настроенные макросы клавиатуры, реагируя только на реальные действия пользователя.
+- **Умные текстовые шаблоны и раскладка macOS**: добавлено автоматическое определение русской раскладки и выравнивание по границам слов — вместо обрывков фраз определяются целые повторяющиеся выражения.
+- **Полноценные цепочки действий**: стрелки перемещения и переключение окон теперь сохраняются внутри повторяющихся сценариев, а не обрывают их.
+
+### 🔒 Подключение ИИ-агентов (MCP-сервер)
+
+- **Как подключить**: откройте **Настройки → ИИ-агенты (MCP сервер)** и включите «Локальный MCP-сервер» — он работает только на вашем компьютере (`127.0.0.1`), при отключении порт полностью закрывается.
+- **Настройка агента**: нажмите **«Скопировать конфиг (Cursor / Antigravity)»** или **«Конфиг для Claude Desktop»** и вставьте в настройки MCP вашего агента — адрес, порт и токен уже подставлены.
+- **Безопасность**: доступ защищён персональным токеном; кнопка **«Перевыпустить»** мгновенно отзывает старый токен (агентам потребуется новый конфиг). Порт можно изменить (1024–65535).
+- **Аналитика для агентов**: отдельным переключателем можно разрешить агентам видеть обезличенную статистику частых шорткатов для оптимизации слоёв.
+
+### 🛠 Действия и шорткаты
+
+- **Поддержка удержания (Hold)**: сочетания, которые вы привыкли зажимать (например, Push-to-Talk), теперь отмечаются специальной пометкой и сохраняются в библиотеку как нативный «Шорткат».</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.10/ActionBoard-mac-v1.5.0-beta.10.dmg" sparkle:version="1.5.0.10" sparkle:shortVersionString="1.5.0-beta.10" sparkle:edSignature="/8jC95Vq2S8Q88xcn5pNQ23N1lKTmKOmJjfpN/YfAcvdXkiJe11NRQv2Vf2jDmp+/t/gUC0Q428gC3QvD6UKBw==" length="329913336" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.10/ActionBoard-mac-v1.5.0-beta.10.zip" sparkle:version="1.5.0.10" sparkle:shortVersionString="1.5.0-beta.10" sparkle:edSignature="yNkK4aWN/Z75UANSDkv89QEkgpJrYM0ubqfwklU/Vi+kNrsu+KkpzUOotAq3fjpmcUkLvY0uNfJJwwkCRdByDQ==" length="327905064" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.10/ActionBoard_Setup_v1.5.0-beta.10.exe" sparkle:version="1.5.0-beta.10" length="199123122" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="16e824ca9c5defd670bafd4df916af7cdec0e1bc118b6cc4f51fa6fd911bb9ad" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.9</title>
             <pubDate>Sun, 29 Nov 2026 20:58:03 +0000</pubDate>
             <sparkle:version>1.5.0.9</sparkle:version>

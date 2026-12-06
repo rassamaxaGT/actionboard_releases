@@ -6,6 +6,29 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.11</title>
+            <pubDate>Sun, 06 Dec 2026 20:48:53 +0000</pubDate>
+            <sparkle:version>1.5.0.11</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.11</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.11</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.11
+
+### ⚡ Аналитика нажатий и интерфейс
+
+- **Гибридные цепочки с текстом**: повторяющиеся сценарии с поиском и вводом текста теперь объединяются в единую цепочку (например, вызов поиска, ввод названия и подтверждение по `Enter` или `Numpad Enter`).
+- **Чистый отчёт без дублей**: отдельные команды и слова, которые встречались только внутри полной цепочки, скрываются, а при самостоятельном использовании показывают точное число отдельных повторений; командные нажатия с `Shift` больше не приклеиваются к следующему тексту.
+- **Упрощённый интерфейс Insights**: убраны лишние блоки подсчёта экономии времени — фокус сделан на частоте и актуальности повторяющихся действий.
+- **Точный счётчик макросов**: на вкладке «Макросы» в библиотеке теперь подсчитываются только макросы — шорткаты больше не учитываются в общем количестве, а пустые группы без макросов скрыты.
+
+### 🛠 Подсветка и оборудование
+
+- **Стабильный фон на слоях с анимацией**: исправлено погасание светодиодов в слоях, где включена только триггерная анимация без фонового цикла или эффекта переключения, а также при подключении клавиатуры на такой слой.
+- **Синхронизация кастомной подсветки после макросов**: устранено пропадание кастомной анимации при автоматическом переключении на профиль во время выполнения аппаратного макроса.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.11/ActionBoard-mac-v1.5.0-beta.11.dmg" sparkle:version="1.5.0.11" sparkle:shortVersionString="1.5.0-beta.11" sparkle:edSignature="FRgOfKQ67z0Ckx4q95K7Sr0J71vpNg+lv7txCrHdmOt8RBSKfnsISMyh+Uq2o6b0X6Ta8sxk9r3GRCkpUNxhCw==" length="330058186" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.11/ActionBoard-mac-v1.5.0-beta.11.zip" sparkle:version="1.5.0.11" sparkle:shortVersionString="1.5.0-beta.11" sparkle:edSignature="Oyt6w69fre84o+W8ppFjz1HqYAzmTVEHm9jIQ6xjYruy4jt3UxuW6D5BUITpwSesTt6/AMp4+XM7rQUIADiUAQ==" length="328026082" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.11/ActionBoard_Setup_v1.5.0-beta.11.exe" sparkle:version="1.5.0-beta.11" length="199153784" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="dce0e757128ac740ec7b06d1b052242da0161f22a03bc6f931ff896b1d60bded" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.10</title>
             <pubDate>Thu, 03 Dec 2026 20:44:47 +0000</pubDate>
             <sparkle:version>1.5.0.10</sparkle:version>

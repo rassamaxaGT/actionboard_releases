@@ -6,6 +6,20 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.18</title>
+            <pubDate>Sat, 19 Dec 2026 14:56:21 +0000</pubDate>
+            <sparkle:version>1.5.0.18</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.18</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.18</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.18
+
+### 🛠 Исправления и интерфейс
+- **Корректный размер иконок приложений на Windows**: исправлена ошибка, из-за которой иконки некоторых программ (`.exe`) отображались в уменьшенном виде в левом верхнем углу чёрного квадрата. Теперь при обнаружении такой заглушки иконка автоматически извлекается напрямую в нормальном масштабе.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.18/ActionBoard-mac-v1.5.0-beta.18.dmg" sparkle:version="1.5.0.18" sparkle:shortVersionString="1.5.0-beta.18" sparkle:edSignature="0FdCXh6S0eUnq/JmDw3gvfMTLP0ImCOtTh4WKbOou2Lmi+uYwDtube63ZE3FvJF+a/ZrORzDOcmSB8E2gGy/CQ==" length="330407917" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.18/ActionBoard-mac-v1.5.0-beta.18.zip" sparkle:version="1.5.0.18" sparkle:shortVersionString="1.5.0-beta.18" sparkle:edSignature="IjGGVEe1OY9r4lF0T8GIbyL/dtjmsGE4ZzYj60eQXL3iIV1QUTgKV5s4MqPOiaPEhCfo3N/yeC15mbXrgNaDAA==" length="328349710" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.18/ActionBoard_Setup_v1.5.0-beta.18.exe" sparkle:version="1.5.0-beta.18" length="199228068" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="ea37a1adde26b9c9fa0e0c9c7c10a082bd53d325fd399281a6a4e4f313837a22" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.17</title>
             <pubDate>Sat, 19 Dec 2026 12:51:15 +0000</pubDate>
             <sparkle:version>1.5.0.17</sparkle:version>

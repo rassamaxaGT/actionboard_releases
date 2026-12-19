@@ -6,6 +6,25 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.17</title>
+            <pubDate>Sat, 19 Dec 2026 12:51:15 +0000</pubDate>
+            <sparkle:version>1.5.0.17</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.17</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.17</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.17
+
+### ⚡ Аналитика и профили
+- **Текстовые вставки как полноценные макросы**: добавление текстового фрагмента из аналитики теперь создаёт обычный макрос с текстовым шагом и стандартной паузой, в который можно добавлять новые клавиши и задержки.
+- **Умное создание профиля**: при создании профиля прямо из аналитики автоматически подтягивается иконка приложения, подбирается её доминирующий цвет для подсветки и создаётся ровно один стартовый слой.
+- **Защита от случайного наведения**: при наведении на пункт «Новый слой» пустой мокап открывается с паузой в 1.5 секунды (а по клику — мгновенно), чтобы случайное движение мыши не создавало лишних слоёв.
+
+### 🛠 Стабильность и оборудование
+- **Возврат к базовому слою при удалении активного профиля**: при удалении текущего активного профиля на клавиатуру сразу заливается «Домашний слой» и подтягивается его подсветка.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.17/ActionBoard-mac-v1.5.0-beta.17.dmg" sparkle:version="1.5.0.17" sparkle:shortVersionString="1.5.0-beta.17" sparkle:edSignature="4wBE7RjiY+thSrtVOzkdEFS0YKkwlxAQ4rYApN44wToT6F2znGr+HBf4LY/zujVG0nAjPwi8js0VMZnuzyKuBg==" length="330403689" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.17/ActionBoard-mac-v1.5.0-beta.17.zip" sparkle:version="1.5.0.17" sparkle:shortVersionString="1.5.0-beta.17" sparkle:edSignature="EHnS3DlI4EzEIzyQTVpa3HID5d/Kp1Mf4olA/GuzU7YBHk7OfVcoBLhJMxEj7BPxT4gqIgaDMGchiNt2UGpXDg==" length="328350094" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.17/ActionBoard_Setup_v1.5.0-beta.17.exe" sparkle:version="1.5.0-beta.17" length="199241920" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="8573c40c4d85b5d2b84de892619efd02bf2b7ca554383d2b6b913491a2abc8ff" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.16</title>
             <pubDate>Sat, 19 Dec 2026 11:52:07 +0000</pubDate>
             <sparkle:version>1.5.0.16</sparkle:version>

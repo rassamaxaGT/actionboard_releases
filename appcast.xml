@@ -6,6 +6,32 @@
         <description>Most recent updates to ActionBoard</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0</title>
+            <pubDate>Tue, 22 Dec 2026 15:51:58 +0000</pubDate>
+            <sparkle:version>1.5.0</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0
+
+### ⚡ Аналитика нажатий (Keystroke Insights)
+- **Умный поиск повторов и цепочек**: приложение находит частые шорткаты, текстовые вставки (включая кириллицу и русскую раскладку) и многошаговые сценарии, отсеивая игровой и системный шум.
+- **Обновлённый раздел статистики**: переработаны вкладки «Обзор», «Повторы» и «Экономия» с графиками за период, подробными окнами слоёв и программ и реальными иконками установленных приложений.
+- **Назначение на слои в один клик**: найденные действия можно сразу добавить на миниатюру клавиатуры и энкодера, создать новый слой на лету или оформить новый профиль с автоподбором иконки и цвета.
+
+### 🛠 Оборудование, Макросы и Интерфейс
+- **Мгновенная синхронизация с клавиатурой**: изменения макросов на активном и фоновых слоях сразу отправляются на устройство без переключения слоёв, а при удалении активного профиля включается «Домашний слой».
+- **Стабильная подсветка и шорткаты**: устранено погасание светодиодов на слоях с триггерной анимацией, добавлена поддержка удержания (Hold) и создание макросов из шорткатов пресета.
+- **Исправления для Windows и интерфейса**: восстановлены оверлеи по Action Button и текстовые сниппеты на Windows, исправлен масштаб иконок `.exe` и работа текстовых описаний.
+
+### 🔒 Безопасность, ИИ-агенты и Стабильность
+- **Локальный MCP-сервер для ИИ-агентов**: в настройках появилось подключение Cursor, Antigravity и Claude Desktop на `127.0.0.1` с защитой персональным токеном и отдельным доступом к обезличенной аналитике.
+- **Локальное шифрование и приватность**: статистика нажатий и счётчик Showpad шифруются на устройстве и полностью удаляются при сбросе; добавлена настройка добровольной отправки обезличенных данных.
+- **Обновления, разрешения и диагностика**: на macOS добавлена отмена загрузки обновления и убран лишний системный запрос после мастера разрешений, а также улучшена надёжность облачной синхронизации и сбора логов.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0/ActionBoard-mac-v1.5.0.dmg" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" sparkle:edSignature="3OFshOrhaoCF19jatHmddqa5/OKNi0V9WGlbBbJ5pslCyxlcIYvaS/USxHAA1zjf1S9W7hzqnY3OTECHB4+0CQ==" length="330648066" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0/ActionBoard-mac-v1.5.0.zip" sparkle:version="1.5.0" sparkle:shortVersionString="1.5.0" sparkle:edSignature="1d6RTQt61M+8E8EmPJgZMRynU7R0hFa8IAeesrQPBVttyUdAbL+vkNd62622lW7VdQVDpPwXMylwen82W/3OCw==" length="328613922" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0/ActionBoard_Setup_v1.5.0.exe" sparkle:version="1.5.0" length="199419904" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="ceb69a911b8f94065b215b2ddd0fb32156884ae40a5bf07310559dc062e62270" />
+        </item>
+        <item>
             <title>ActionBoard 1.4.8</title>
             <pubDate>Sun, 08 Nov 2026 22:11:41 +0000</pubDate>
             <sparkle:version>1.4.8</sparkle:version>

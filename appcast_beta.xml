@@ -6,6 +6,21 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.21</title>
+            <pubDate>Tue, 22 Dec 2026 06:57:44 +0000</pubDate>
+            <sparkle:version>1.5.0.21</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.21</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.21</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.21
+
+### ⚡ Аналитика нажатий и интерфейс
+- **Иконки профилей в статистике слоёв**: в блоке «Самый активный слой», а также в окнах «Слои» и «Неиспользуемые назначения» теперь автоматически подгружается иконка привязанного приложения (а для домашнего слоя — фирменный логотип ActionBoard).
+- **Аккуратное отображение без рамок**: убраны лишние чёрные поля вокруг иконок профилей в карточках аналитики — теперь иконки заполняют свой контейнер полностью.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.21/ActionBoard-mac-v1.5.0-beta.21.dmg" sparkle:version="1.5.0.21" sparkle:shortVersionString="1.5.0-beta.21" sparkle:edSignature="6LeBfe0l6QvtMoMg8Ndz430Br8wSTt8k2l4JX/Qu7YZ980JsovTlHg/MoAW5qYizk0cDMkrUcUeedn3l0AVCBw==" length="330648452" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.21/ActionBoard-mac-v1.5.0-beta.21.zip" sparkle:version="1.5.0.21" sparkle:shortVersionString="1.5.0-beta.21" sparkle:edSignature="mp2oAe575f4LCOf/IE0J8fA4WPWwUeEGu1ux8bJ+gWj4geI7Umnjb3c8rw92zZpcoMj3v+AdXfNMp7LlN9IVDw==" length="328614304" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.21/ActionBoard_Setup_v1.5.0-beta.21.exe" sparkle:version="1.5.0-beta.21" length="199425593" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="c47020ce22d75286388bd657323b302a7c2ed8dc51124a883804e1552716c046" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.20</title>
             <pubDate>Tue, 22 Dec 2026 06:27:59 +0000</pubDate>
             <sparkle:version>1.5.0.20</sparkle:version>

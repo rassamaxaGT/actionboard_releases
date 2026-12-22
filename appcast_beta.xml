@@ -6,6 +6,26 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.0-beta.20</title>
+            <pubDate>Tue, 22 Dec 2026 06:27:59 +0000</pubDate>
+            <sparkle:version>1.5.0.20</sparkle:version>
+            <sparkle:shortVersionString>1.5.0-beta.20</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.0-beta.20</link>
+            <description># 🚀 Обновление ActionBoard v1.5.0-beta.20
+
+### ⚡ Аналитика нажатий и интерфейс
+- **Обновлённый дизайн аналитики**: добавлен новый экран первого включения, переработаны вкладки «Обзор» и «Что упростить», а также добавлены подробные окна слоёв, программ и неиспользуемых назначений.
+- **Умное назначение на слои**: найденные повторы (шорткаты, макросы и вставки текста) точно сопоставляются с вашими профилями, слоями, клавишами и энкодером — их можно сразу добавить в нужный слот.
+- **Иконки программ в статистике**: в блоке «Активность по программам» теперь автоматически подгружаются реальные иконки установленных приложений.
+- **Удобные фильтры и настройки**: скрытые действия перенесены в отдельный фильтр внутри «Повторов», а выбор режима сбора и сброс истории — в окно «Настроить аналитику».
+
+### 🔒 Приватность и стабильность
+- **Локальное шифрование данных**: статистика нажатий по-прежнему обрабатывается локально, а в окне включения добавлена отдельная настройка добровольной отправки обезличенных данных.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.20/ActionBoard-mac-v1.5.0-beta.20.dmg" sparkle:version="1.5.0.20" sparkle:shortVersionString="1.5.0-beta.20" sparkle:edSignature="2ivrSOnIH13sTp5LLXRbD8INRL/r/+uBKNiygBbsKnINrivTMjPD3tnEkGNtxzald6ToJUhR0s+PcQsNLaLjCA==" length="330645293" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.20/ActionBoard-mac-v1.5.0-beta.20.zip" sparkle:version="1.5.0.20" sparkle:shortVersionString="1.5.0-beta.20" sparkle:edSignature="NMrpFZhDmNYPUq3LUsFiVgU10287kSP0d+5y3tZOYAnIWPHKIbmShNuaXWHLZbjWNdqY8KAOjUivbpegPJEzCg==" length="328610591" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.0-beta.20/ActionBoard_Setup_v1.5.0-beta.20.exe" sparkle:version="1.5.0-beta.20" length="199438524" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="093bb15a815e3c603ca2b0a10c6488d150f38bd25369768ea12015fb7b288af8" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.19</title>
             <pubDate>Sun, 20 Dec 2026 09:00:09 +0000</pubDate>
             <sparkle:version>1.5.0.19</sparkle:version>

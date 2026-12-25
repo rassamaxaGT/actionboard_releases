@@ -6,6 +6,30 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.1-beta.1</title>
+            <pubDate>Fri, 25 Dec 2026 10:45:39 +0000</pubDate>
+            <sparkle:version>1.5.1.1</sparkle:version>
+            <sparkle:shortVersionString>1.5.1-beta.1</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.1-beta.1</link>
+            <description># 🚀 Обновление ActionBoard v1.5.1-beta.1
+
+### ⚡ Улучшение рекомендаций и аналитики
+- **Более точные подсказки макросов**: приложение лучше понимает, какие рекомендации действительно оказываются полезными и остаются в вашей раскладке, а какие лучше не предлагать снова.
+- **Обновлённая оценка пользы**: учёт созданных из рекомендаций действий стал точнее, чтобы подсказки со временем становились ещё удобнее.
+- **Фоновая работа без задержек**: все расчёты выполняются аккуратно в фоне и не влияют на скорость запуска и отклик интерфейса.
+
+### 🔒 Приватность и контроль
+- **Бережное отношение к данным**: по умолчанию ваши действия, тексты и список программ остаются только на вашем устройстве. Расширенное участие в улучшении алгоритмов включается исключительно по вашему желанию.
+- **Полное управление в настройках**: вы всегда можете отключить участие в улучшении рекомендаций или одним нажатием удалить ранее сохранённые данные в разделе «Аккаунт».
+
+### 🛠 Стабильность и интерфейс
+- **Исправлено скрытие лишних рекомендаций**: скрытые карточки теперь корректно запоминаются и больше не отвлекают.
+- **Повышена общая стабильность**: улучшена работа приложения при переключении слоёв и синхронизации.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.1/ActionBoard-mac-v1.5.1-beta.1.dmg" sparkle:version="1.5.1.1" sparkle:shortVersionString="1.5.1-beta.1" sparkle:edSignature="0rYMH+BSm8Xu2YRBEEVz7H1gqn+Nipp5Q5mri5Y7PsH0Gdv3zzXTGD/mjWg4GV1VfzmXF4D56Ah31/c4c9vKAg==" length="331900795" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.1/ActionBoard-mac-v1.5.1-beta.1.zip" sparkle:version="1.5.1.1" sparkle:shortVersionString="1.5.1-beta.1" sparkle:edSignature="rYJfoV4Ve0Uopv2vfLFLPjKLAVYm1b31hvicXas544+/Z7W5suNGm6I3P7riKxPzWKP/XeV6IHnfI33AAZHLAg==" length="329928452" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.1/ActionBoard_Setup_v1.5.1-beta.1.exe" sparkle:version="1.5.1-beta.1" length="199814568" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="3d8a45c0fa1c08ceabb25daa84f9dd5d85993a7ae45f8b4e499c2a7a24d1e2b2" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.0-beta.21</title>
             <pubDate>Tue, 22 Dec 2026 06:57:44 +0000</pubDate>
             <sparkle:version>1.5.0.21</sparkle:version>

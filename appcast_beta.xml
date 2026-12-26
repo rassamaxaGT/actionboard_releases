@@ -6,6 +6,26 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.1-beta.5</title>
+            <pubDate>Sat, 26 Dec 2026 15:41:58 +0000</pubDate>
+            <sparkle:version>1.5.1.5</sparkle:version>
+            <sparkle:shortVersionString>1.5.1-beta.5</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.1-beta.5</link>
+            <description># 🚀 Обновление ActionBoard v1.5.1-beta.5
+
+### ⚡ Уведомления и стабильность
+
+- **Исправлено отображение всплывающих уведомлений**: устранена коллизия при переподключении канала доставки, из-за которой новые сообщения от команды не всплывали в окне приложения.
+- **Ускорена доставка и пробуждение из трея**: уменьшен интервал резервной проверки при недоступном прямом соединении, а отложенные тихие уведомления теперь надёжно показываются при возврате окна из фона.
+
+### 🔒 Диагностика
+
+- **Расширена диагностика рассылок**: добавлено подробное логирование всех этапов получения и показа уведомлений для быстрого разбора сетевых сбоев.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.5/ActionBoard-mac-v1.5.1-beta.5.dmg" sparkle:version="1.5.1.5" sparkle:shortVersionString="1.5.1-beta.5" sparkle:edSignature="DPYhekgJi/I6LljDX332+iZpHrE/pGrsO9ttuo/rl9bQ+seKrM7g754gBUr1o+xI8vRNETCPR0gZsthu6vNZAw==" length="332046828" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.5/ActionBoard-mac-v1.5.1-beta.5.zip" sparkle:version="1.5.1.5" sparkle:shortVersionString="1.5.1-beta.5" sparkle:edSignature="0Ndil/v2IYIDXbbbQDsTOCy8jOH+3H0Ei7fLZNGGGX7+QjGKNp88kdUPV6aUDIr4je8cPKL86mLYhOmlcXADBQ==" length="330135802" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.5/ActionBoard_Setup_v1.5.1-beta.5.exe" sparkle:version="1.5.1-beta.5" length="199873118" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="229b81ff2502d23767e8ed8f8075de5d6d70658e5679663dac3f4f9f66800c45" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.1-beta.4</title>
             <pubDate>Sat, 26 Dec 2026 12:34:17 +0000</pubDate>
             <sparkle:version>1.5.1.4</sparkle:version>

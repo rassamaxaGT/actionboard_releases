@@ -6,6 +6,27 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.1-beta.3</title>
+            <pubDate>Sat, 26 Dec 2026 11:09:05 +0000</pubDate>
+            <sparkle:version>1.5.1.3</sparkle:version>
+            <sparkle:shortVersionString>1.5.1-beta.3</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.1-beta.3</link>
+            <description># 🚀 Обновление ActionBoard v1.5.1-beta.3
+
+### ⚡ Аналитика и синхронизация
+
+- **Мгновенная синхронизация статистики**: данные локального перерасчёта, смены режима и согласия теперь отправляются сразу, не дожидаясь следующего дня.
+- **Повышена надёжность доставки**: добавлены автоматические повторы при временных сбоях сети и защита от потери обновлений на Windows и macOS.
+
+### 🔒 Безопасность и диагностика
+
+- **Усилена защита передачи данных**: добавлена сквозная проверка целостности для всех пакетов состояния раскладки.
+- **Прозрачная диагностика для тестировщиков и команды**: ошибки отправки теперь фиксируются в логах, а для создателей доступны уведомления и кнопка принудительной проверки связи в разделе «Аккаунт».</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.3/ActionBoard-mac-v1.5.1-beta.3.dmg" sparkle:version="1.5.1.3" sparkle:shortVersionString="1.5.1-beta.3" sparkle:edSignature="eDNmJvpE5QIHzfxq1fWGCE3WA0VoomfJmjY4mkETxoabO5xh0ts9td/DXkfwqHQyQu6y2L6x9XvPSPoM5M3wCw==" length="331964380" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.3/ActionBoard-mac-v1.5.1-beta.3.zip" sparkle:version="1.5.1.3" sparkle:shortVersionString="1.5.1-beta.3" sparkle:edSignature="B42CxHmqhr4306VlFXgCz8gMTxg0GlqDsyKFV9Wghkc6o8T8fIhr0o2C2e/EGS9qiuqD99wST4ohUDHozAYTDQ==" length="329971013" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.3/ActionBoard_Setup_v1.5.1-beta.3.exe" sparkle:version="1.5.1-beta.3" length="199820859" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="38ae11f42930c8afc8fd9188a190982383fc8ccff24f8bcdbc095626fea3bb42" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.1-beta.2</title>
             <pubDate>Fri, 25 Dec 2026 11:21:50 +0000</pubDate>
             <sparkle:version>1.5.1.2</sparkle:version>

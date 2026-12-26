@@ -6,6 +6,22 @@
         <description>ActionBoard update feed</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.1-beta.6</title>
+            <pubDate>Sat, 26 Dec 2026 16:01:56 +0000</pubDate>
+            <sparkle:version>1.5.1.6</sparkle:version>
+            <sparkle:shortVersionString>1.5.1-beta.6</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.1-beta.6</link>
+            <description># 🚀 Обновление ActionBoard v1.5.1-beta.6
+
+### ⚡ Уведомления и сеть
+
+- **Исправлено подключение мгновенных уведомлений**: устранена сетевая ошибка при установлении защищённого WebSocket-соединения, из-за которой рассылки от команды не доходили в реальном времени.
+- **Стабильная работа через встроенный обход блокировок**: защищённые потоковые соединения теперь корректно определяют порт и работают без сбоев на Windows и macOS.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.6/ActionBoard-mac-v1.5.1-beta.6.dmg" sparkle:version="1.5.1.6" sparkle:shortVersionString="1.5.1-beta.6" sparkle:edSignature="5BX2+RH6BY/dpeW8PrryIOMsGY1ZNaGnMRTQVqPkU2fy4bh40MrIuzNAAsS+08gGx2pKp2AT6dGJRuuycsLEBw==" length="332036214" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.6/ActionBoard-mac-v1.5.1-beta.6.zip" sparkle:version="1.5.1.6" sparkle:shortVersionString="1.5.1-beta.6" sparkle:edSignature="uQuRKZ+sGqLZY3zQeQtLIcRZ1os+q34fmYbMylnnhdjPm0Q9g5ItFGCqGDl1gOhvQh2sz69CJvQ3kGO9b5lPAg==" length="330121955" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.1-beta.6/ActionBoard_Setup_v1.5.1-beta.6.exe" sparkle:version="1.5.1-beta.6" length="199881572" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="d40c4fc19147610efac38622915e185676a5a79f8bd4dd025cfb926677761ef8" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.1-beta.5</title>
             <pubDate>Sat, 26 Dec 2026 15:41:58 +0000</pubDate>
             <sparkle:version>1.5.1.5</sparkle:version>

@@ -6,6 +6,28 @@
         <description>Most recent updates to ActionBoard</description>
         <language>en</language>
         <item>
+            <title>ActionBoard 1.5.2</title>
+            <pubDate>Wed, 30 Dec 2026 13:42:11 +0000</pubDate>
+            <sparkle:version>1.5.2</sparkle:version>
+            <sparkle:shortVersionString>1.5.2</sparkle:shortVersionString>
+            <link>https://github.com/rassamaxaGT/actionboard_releases/releases/tag/v1.5.2</link>
+            <description># 🚀 Обновление ActionBoard v1.5.2
+
+### ⚡ Аналитика нажатий
+
+- **Свежие паттерны при каждом открытии**: окно «Статистика» теперь автоматически обновляет расчёт при открытии из трея и сразу показывает новые повторы за выбранный период (по умолчанию — за неделю).
+- **Исправлены нули на экране «Обзор»**: если клавиатура ActionBoard не использовалась последние 7 дней, вкладка корректно отображает статистику обычной клавиатуры вместо нулей и поясняет состояние графика.
+- **Точное определение активного приложения**: первая активная программа сразу фиксируется после включения сбора нажатий.
+
+### 🔒 Надёжность и сбор данных
+
+- **Стабильная работа после сброса разрешений на macOS**: перехват нажатий корректно возобновляется сразу после повторной выдачи доступа без перезапуска приложения.
+- **Защита локальной истории**: улучшено восстановление данных статистики и списка приложений при смене системного ключа шифрования.</description>
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.2/ActionBoard-mac-v1.5.2.dmg" sparkle:version="1.5.2" sparkle:shortVersionString="1.5.2" sparkle:edSignature="nY50yWcZk2IH9JYiEKUvvW2erNOjHei5er13kFSy0vTlkUgdWV7MxuzkZ7s2Yj3CkRPQmF4DGzv2zgkSRFcyBQ==" length="332110357" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.2/ActionBoard-mac-v1.5.2.zip" sparkle:version="1.5.2" sparkle:shortVersionString="1.5.2" sparkle:edSignature="7A6Pxutu7qwqZnN3/eo3ofFyX0/0r12Rrehs0ATP1b3/m0OT+MReG4nZ410ngExB1Wvcucf3BJA5vtgMME+BAw==" length="330121177" type="application/octet-stream" sparkle:os="macos" />
+            <enclosure url="https://github.com/rassamaxaGT/actionboard_releases/releases/download/v1.5.2/ActionBoard_Setup_v1.5.2.exe" sparkle:version="1.5.2" length="199880679" type="application/octet-stream" sparkle:os="windows" sparkle:sha256="d023227bbe251a0f7c827021b2f9f64a57f9f3f928a12167b8aa7d5665709ab9" />
+        </item>
+        <item>
             <title>ActionBoard 1.5.1</title>
             <pubDate>Sun, 27 Dec 2026 10:09:52 +0000</pubDate>
             <sparkle:version>1.5.1</sparkle:version>
